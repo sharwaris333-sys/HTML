@@ -1,0 +1,105 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Form</title>
+    <style>
+        body{
+            background-color: rgb(215, 141, 178);
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            padding: 20px;
+            
+        }
+        h1{
+            text-align: center;
+            color:black;
+        }
+        hr{
+            border: none;
+            height: 2px;
+            background-color: rgb(13, 13, 13);
+            margin: 5px 0;
+            border-radius: 10px;
+
+        }
+        
+        
+        input[type="radio"],
+        input[type="checkbox"]{
+            margin-right: 8px;
+        }
+        input[ type="submit"]{
+            background-color: crimson;
+            color: aliceblue;
+            padding: 10px 20px;
+            border: none;
+            border-radius: 10px;
+            cursor: pointer;
+            font-weight: bold;
+        }
+        input[type="submit"]:hover{
+            background-color: darkblue;
+        }
+
+
+
+    </style>
+</head>
+<body>
+
+ <form>
+    <h1>Form</h1>
+    <!-- Text field -->
+     <label for="name"> Full Name:</label><br>
+     <input type="text" id="name" name="name" placeholder="Enter your name"><br>
+     <br>
+     <!-- Email Id-->
+     <label for="email"> Your Email:</label><br>
+     <input type="email" id="email" name="email" placeholder="Enter your email"><br>
+     <br>
+     <!-- Phone Number-->
+     <label for="phone"> Phone Number:</label><br>
+     <input type="tel" id="phone" name="phone" placeholder="Enter your phone number"><br>
+     <br>
+     <hr>
+     <!-- Gender (Radio Button)-->
+      <label>Gender:</label><br> 
+      <input type="radio" id="male" name="Gender" value="Male">
+      <label for="male">Male</label><br>
+      <input type="radio" id="female" name="Gender" value="female">
+      <label for="female">female</label><br><br>
+      <hr>
+      <!-- Checkboxes-->
+       <label>Hobbies:</label><br> 
+      <input type="checkbox" id="coding" name="Hobbies" value="Coding">
+      <label for="coding">Coding</label><br>
+      <input type="checkbox" id="Testing" name="Hobbies" value="Testing">
+      <label for="Testing">Tester</label><br>
+      <input type="checkbox" id="Frontend" name="Hobbies" value="Frontend">
+      <label for="Frontend">Frontend</label><br>
+      <input type="checkbox" id="Backend" name="Hobbies" value="Backend">
+      <label for="Backend">Backend</label><br><br>
+      <hr>
+      <!-- Drop down list-->
+       <label for="subject">favorite Subjects:</label>
+       <select id="subject" name="subject">
+        <option value="html">HTML</option>
+        <option value="DBMS">DBMS</option>
+        <option value="java">Java</option>
+        <option value="python">PYTHON</option>
+        <option value="Css">CSS</option>
+        <option value="Javascript">Javascript</option>
+       </select><br><br>
+       <hr>
+       <!--Textarea for the feedback-->
+       <label for="message">feedback:</label><br>
+       <textarea id="message" name="message" rows="5" cols="30" placeholder="Type your feedback"></textarea>
+    <br><br>
+    <!-- Submit Button-->
+     <input type="submit" value="Send">
+ </form>
+    
+</body>
+</html>
